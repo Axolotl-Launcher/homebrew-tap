@@ -1,6 +1,6 @@
 cask "axolotl-launcher" do
-  version "1.10.1"
-  sha256 "7a3c306db728f48488ee0b2317bab436fdbc471d5aba717e8eb15ef450b593b8"
+  version "1.11.4"
+  sha256 "f91d63652f1d89719eec5c1c681832328a728be6d42b3b2913957bc95a1c1f77"
 
   url "https://github.com/Axolotl-Launcher/Axolotl/releases/download/v#{version}/Axolotl.Launcher_#{version}_universal.dmg"
   name "Axolotl Launcher"
